@@ -30,3 +30,7 @@ Access the project file below:
 
 [Automated eNodeB Baseline Audit Project](https://funmatt-my.sharepoint.com/:x:/g/personal/admin_funmatt_onmicrosoft_com/IQBvVkrMeNC2QbSXV3vioPglAWTYfZEancp50_OvOKMftAc?e=LWYvbb)
 
+## My Key Learnings & Implementation Notes
+- Explored how Power Query automates baseline audits across 17 Managed Objects (MOs) for 4G eNodeBs.
+- Verified parameter consistency across sheets like `AnrFunctionEUtran`, `AdmissionControl`, and `DrxProfile`.
+- Tested automated discrepancy detection against baseline standards.
